@@ -26,5 +26,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      - name: Pause so the artifact is ready
+        run: sleep 15
       - id: deployment
         uses: actions/deploy-pages@v4
