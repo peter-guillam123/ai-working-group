@@ -28,6 +28,10 @@ python3 -m http.server 8811
 
 ## Changelog
 
+### 7 December 2026: real discoveries, brought up to date
+
+Two months on, the bottom of "The hard tests are falling" looked out of date. Three things have happened since October that matter more than any benchmark: OpenAI's much faster way to multiply matrices, Levent Alpöge's Riemann hypothesis proof made with Claude and certified by Lean's checkers, and Anthropic and OpenAI saying their unreleased models found weaknesses in the maths behind internet encryption. Each now gets a card, with a red line saying honestly how far it has been checked. AlphaEvolve, Erdős and the "2×" pace figure came off to make room.
+
 ### 29 September 2026, evening: the Fairford explainer
 
 A worked example for the group, built by Claude Code in about an hour:

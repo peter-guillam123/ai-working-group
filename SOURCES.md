@@ -60,6 +60,19 @@ Company user numbers are self-reported, unaudited, and each company counts diffe
 | An OpenAI model disproved Erdős's 1946 unit distance conjecture, May 2026 | Quanta Magazine, 3 Aug 2026 | outlet |
 | Strawberry r's | Widely reported, 2024 | outlet |
 
+Slide 8's bottom half was rebuilt on 7 December 2026 as three recent discoveries. AlphaEvolve, the Erdős result and Epoch's "2×" pace came off the slide; their sources stay above for the record.
+
+| Claim | Source | Label |
+|---|---|---|
+| October 2026: OpenAI proved the matrix multiplication exponent is at most 9/4 (2.25); the previous best was about 2.371, moved in the third decimal place by recent human and AI work | Scientific American, 1 Dec 2026 (Anil Ananthaswamy), https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/ ; exposition by Amanov, van den Berg and Zuiddam, arXiv 2610.30054, 21 Oct 2026 ("OpenAI's recent proof that ω ≤ 9/4") | read |
+| "Still being checked": SciAm says the proof is yet to be fully understood and verified by mathematicians. SciAm also reports a later OpenAI proof (24 Nov) that 2.25 is the floor; that is unconfirmed, so the slide claims only the faster method | Scientific American, as above | read |
+| 20 Nov 2026: Levent Alpöge released a proof of the Riemann hypothesis as a 17-million-line Lean library; the Lean FRO and Mathlib Initiative certified statement and proof on 21 Nov | Lean community blog, "Lean verification of the Riemann Hypothesis", 21 Nov 2026, https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ | read |
+| Made with Claude; Alpöge works at Anthropic; he guided the model (WSJ, via Wikipedia) | Wikipedia, "Alpöge's proof of the Riemann hypothesis", read 7 Dec 2026 | outlet |
+| No complete human-readable account published as of 3 Dec 2026; Clay Institute waiting at least two years | Wikipedia, as above | outlet |
+| Riemann hypothesis posed in 1859 | Background | background |
+| 5 Dec 2026: Anthropic and OpenAI said researchers using unreleased models independently found weaknesses "in cryptography currently used to secure the internet"; reported to the US government; algorithms not named; NIST post-quantum standards unaffected | BleepingComputer, 5 Dec 2026 (Lawrence Abrams), https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/ , quoting the joint statement | outlet. The companies' own statements were not fetched |
+| The NSA urged operators of national security systems to speed up their move to post-quantum cryptography, citing the AI companies' discoveries | BleepingComputer, as above; The Hacker News and others via search | outlet |
+
 ## 10 Now it acts on your behalf
 
 | Claim | Source | Label |

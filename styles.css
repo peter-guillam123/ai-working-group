@@ -3811,3 +3811,18 @@ a.chat-bubble:hover { background: var(--guardian-blue); color: var(--paper); }
 .try-col li { font-size: 20px; padding: 12px 0 13px; }
 .ex-lede { max-width: none; }
 .ex-card { padding: 16px 22px 16px; } .ex-prompt { margin-bottom: 8px; } .ex-tests { padding-top: 8px; } .ex-lede { margin-bottom: 20px; }
+
+/* Slide 8: three recent discoveries */
+.finds3 { margin-top: 22px; padding-top: 16px; border-top: 3px solid var(--ink); }
+.finds3 .wg-label { margin: 0 0 12px; }
+.f3-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.f3 { display: flex; flex-direction: column; }
+.f3-when { margin: 0 0 4px; font-family: var(--mono); font-size: 17px; color: var(--news-red); }
+.f3 h3 { margin: 0 0 6px; font-family: var(--display); font-weight: 700; font-size: 30px; line-height: 1.1; color: var(--ink); }
+.f3 p { margin: 0; font-family: var(--body); font-size: 19px; line-height: 1.38; color: var(--ink); }
+.f3 .f3-status { margin-top: auto; padding-top: 10px; font-family: var(--ui); font-size: 16px; font-weight: 700; color: var(--l2); }
+.slide--better .finds3 { margin-top: 14px; padding-top: 14px; }
+.slide--better .finds3 .wg-label { margin-bottom: 8px; }
+.slide--better .f3 h3 { font-size: 28px; }
+.slide--better .better-note { margin-top: 10px; }
+.slide--better .finds3 { margin-top: 6px; }
