@@ -44,7 +44,7 @@ Company user numbers are self-reported, unaudited, and each company counts diffe
 | Reasoning: GPT-4o solved 12% of AIME 2024 problems, o1 74% (one attempt each) | OpenAI, "Learning to reason with LLMs", 12 Sep 2024. https://openai.com/index/learning-to-reason-with-llms/ (page blocks our fetches; figures confirmed by search of the page and several secondary sources) | outlet |
 | The two answers to the council question | Illustrative, labelled as such on the slide | ours |
 | MCP, the shared connector standard, now run by the Linux Foundation's Agentic AI Foundation | https://aaif.io/projects/model-context-protocol | outlet |
-| Harness names (Claude Code, Cowork, Claude in Chrome, Codex, ChatGPT Work, Gemini Spark, Comet) | Research notes, 29 Sep 2026 | read / outlet |
+| Harness examples: Claude Code (files and command line), Gemini in Sheets (the open spreadsheet), Muse (email, forms, payments; asks before paying) | Claude Code and Gemini in Sheets: product descriptions. Muse: see the Muse rows under Acting for you | read |
 
 ## The hard tests are falling (after the reasoning slide)
 

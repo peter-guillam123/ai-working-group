@@ -3826,3 +3826,12 @@ a.chat-bubble:hover { background: var(--guardian-blue); color: var(--paper); }
 .slide--better .f3 h3 { font-size: 28px; }
 .slide--better .better-note { margin-top: 10px; }
 .slide--better .finds3 { margin-top: 6px; }
+
+/* Harness examples (8 December 2026). Three named harnesses, each with
+   one line on what it lets the model reach. Replaces the MCP paragraph
+   and the name chips. The unlabelled .wg-eyebrow gets its label style. */
+.wg-eyebrow { font-family: var(--ui); font-weight: 700; font-size: 18px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 14px; }
+.hx-list { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+.hx-list li { display: grid; grid-template-columns: 230px 1fr; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--hairline); align-items: baseline; }
+.hx-list strong { font-family: var(--display); font-weight: 500; font-size: 30px; line-height: 1.1; color: var(--ink); }
+.hx-list span { font-family: var(--body); font-size: 22px; line-height: 1.4; color: var(--ink-soft); }

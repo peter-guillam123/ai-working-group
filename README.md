@@ -28,6 +28,10 @@ python3 -m http.server 8811
 
 ## Changelog
 
+### 8 December 2026, later: three harnesses instead of a paragraph
+
+The harness slide's second paragraph, about MCP and the tools that "send and spend", read strangely and the chips under it were just names. They're replaced by three harnesses and what each lets the model reach: Claude Code, Gemini in Sheets and Muse. Email and Payments are no longer marked red, since nothing on the slide explains the red now.
+
 ### 8 December 2026: the harness before the loop
 
 Swapped layers 3 and 4. The loop's example is booking a train: it opens a browser and clicks through to the checkout, which only makes sense once you know the model can have a browser at all. So the harness now comes third and the loop fourth: it guesses words, it thinks, it gets tools, then it keeps going on its own. The map slide, the two layer slides, their badges and the timeline's colours all follow, so the harness is green and the loop ink. The harness slide's hub now shows just the model and reasoning at its centre, with the harness as the green rim around it.
