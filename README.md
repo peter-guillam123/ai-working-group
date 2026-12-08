@@ -28,6 +28,10 @@ python3 -m http.server 8811
 
 ## Changelog
 
+### 8 December 2026: the harness before the loop
+
+Swapped layers 3 and 4. The loop's example is booking a train: it opens a browser and clicks through to the checkout, which only makes sense once you know the model can have a browser at all. So the harness now comes third and the loop fourth: it guesses words, it thinks, it gets tools, then it keeps going on its own. The map slide, the two layer slides, their badges and the timeline's colours all follow, so the harness is green and the loop ink. The harness slide's hub now shows just the model and reasoning at its centre, with the harness as the green rim around it.
+
 ### 7 December 2026: real discoveries, brought up to date
 
 Two months on, the bottom of "The hard tests are falling" looked out of date. Three things have happened since October that matter more than any benchmark: OpenAI's much faster way to multiply matrices, Levent Alpöge's Riemann hypothesis proof made with Claude and certified by Lean's checkers, and Anthropic and OpenAI saying their unreleased models found weaknesses in the maths behind internet encryption. Each now gets a card, with a red line saying honestly how far it has been checked. AlphaEvolve, Erdős and the "2×" pace figure came off to make room.
